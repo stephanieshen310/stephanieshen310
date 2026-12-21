@@ -1,7 +1,7 @@
-## Hi, I'm Stephanie 👋
-Math student at UC San Diego, interested in markets, macro, and data.
+## Hi, I'm Stephanie 
+Math @ UC San Diego | Finance · Quantitative Analysis
 
-- Junior Analyst, Student Foundation Investment Committee (SFIC) at UCSD
-- Consultant, Lumnus Consulting
-- Currently learning: Python for financial data analysis
-- 📫 [LinkedIn](https://www.linkedin.com/in/stephanie-shen-0451b031a)
+- Junior Analyst, Student Foundation Investment Committee (SFIC) @ UCSD
+- Consultant, Lumnus Consulting @ UCSD
+- Outside of work: fitness & nutrition, fashion & travel, AI & markets
+-  [LinkedIn](https://www.linkedin.com/in/stephanie-shen-0451b031a)
